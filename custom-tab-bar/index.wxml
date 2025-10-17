@@ -1,0 +1,40 @@
+<view class="mod-tabs {{isIpx?'iphonX':''}}">
+  <view
+    bindtap="gourl"
+    class="items {{page==='index'?'active':''}}"
+    data-type="index"
+  >
+    <image
+      class="icon"
+      mode="scaleToFill"
+      src="../static/hws/tabs/icon-home{{page==='index'?'-cur':''}}.svg"
+    ></image>
+    <text class="txt">首页</text>
+  </view>
+  <view class="items item-scan">
+    <button
+      bindgetuserinfo="bindGetUserInfo"
+      class="getauthor"
+      openType="getUserInfo"
+    ></button>
+    <image
+      bindtap="gourl"
+      class="icon"
+      data-type="scan"
+      mode="scaleToFill"
+      src="../static/hws/tabs/icon-scan.png"
+    ></image>
+  </view>
+  <view
+    bindtap="gourl"
+    class="items {{page==='mine'?'active':''}}"
+    data-type="mine"
+  >
+    <image
+      class="icon"
+      mode="scaleToFill"
+      src="../static/hws/tabs/icon-mine{{page==='mine'?'-cur':''}}.svg"
+    ></image>
+    <text class="txt">我的</text>
+  </view>
+</view>

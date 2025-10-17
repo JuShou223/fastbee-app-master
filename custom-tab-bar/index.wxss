@@ -1,0 +1,73 @@
+page {
+  background-position: center bottom 120rpx;
+}
+.mod-tabs {
+  background: #fff;
+  border-top: 2rpx solid #c4c4c4;
+  bottom: 0;
+  box-shadow: 0-6rpx 24rpx rgba(0, 0, 0, 0.1);
+  display: -webkit-flex;
+  display: flex;
+  height: 95rpx;
+  left: 0;
+  position: fixed;
+  text-align: center;
+  width: 100%;
+  z-index: 2;
+}
+.mod-tabs.iphonX {
+  height: 145rpx;
+}
+.mod-tabs .items {
+  flex: 1;
+  padding-top: 8rpx;
+  position: relative;
+}
+.mod-tabs .icon {
+  height: 50rpx;
+  width: 50rpx;
+}
+.mod-tabs .item-scan .icon {
+  border-radius: 50%;
+  box-shadow: 0-12rpx 24rpx rgba(0, 0, 0, 0.1);
+  height: 180rpx;
+  margin-top: -90rpx;
+  overflow: hidden;
+  position: relative;
+  width: 180rpx;
+}
+.mod-tabs .txt {
+  color: #707070;
+  display: block;
+  font-size: 20rpx;
+  line-height: 1;
+}
+.mod-tabs .active .txt {
+  color: #f08300;
+}
+.mod-tabs .item-scan {
+  position: relative;
+}
+.getauthor {
+  background: #f08300;
+  border-radius: 50%;
+  height: 140rpx;
+  left: 50%;
+  margin: -70rpx 0 0-70rpx;
+  opacity: 0;
+  position: absolute;
+  top: 0;
+  width: 140rpx;
+  z-index: 2;
+}
+.items .msg {
+  bottom: 76rpx;
+  height: 64rpx;
+  left: 55%;
+  position: absolute;
+  width: 64rpx;
+}
+.items .msg image {
+  height: 100%;
+  width: 100%;
+}
